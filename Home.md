@@ -1,2 +1,2 @@
-Welcome to lpa wiki.
-Here you can learn fully - using of LPA and P/.
+This WIKI Won't get any new update.
+You can read "Ever" Wiki from [here.](https://evrlang.github.io/ever/wiki/index.html)
